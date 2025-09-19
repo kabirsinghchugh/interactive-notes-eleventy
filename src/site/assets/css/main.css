@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Small custom tweaks */
+:root { --bg: #f8fafc; --text: #334155; }
+body { background-color: var(--bg); color: var(--text); }

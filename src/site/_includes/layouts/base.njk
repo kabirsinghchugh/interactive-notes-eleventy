@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{% if title %}{{ title }} — {% endif %}Interactive Notes</title>
+
+  <!-- KaTeX CSS (served from CDN for now) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+
+  <!-- Local compiled Tailwind -->
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body class="font-sans">
+  <header class="container mx-auto p-4 border-b">
+    <h1 class="text-2xl font-semibold"><a href="/">Interactive Notes</a></h1>
+  </header>
+  <main class="container mx-auto p-4">
+    {{ content | safe }}
+  </main>
+  <footer class="container mx-auto p-4 text-sm text-slate-500">
+    Built with Eleventy.
+  </footer>
+</body>
+</html>
